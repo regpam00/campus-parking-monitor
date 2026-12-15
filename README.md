@@ -61,3 +61,10 @@ Prerequisites
 
 * Language: C++ (Standard Library: "iostream", "iomanip", "cmath", "string")
 * Concepts Demonstrated: Nested control structures, input validation loops, state tracking, conditional overflow routing, and formatted console table output.
+
+# 🎓 Author & Project Context
+
+- **Developer:** Regine Pamphile
+- **Academic Context:** Developed for *COP 1334 – Introduction to C++ Programming* at Miami Dade College (Summer 2026)
+- **Focus:** Translating multi-tier business rules (capacity limits, overflow routing, and role-based pricing) into a reliable, user-validated CLI application.
+
