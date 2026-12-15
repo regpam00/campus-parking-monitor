@@ -170,12 +170,12 @@ int main()
 
                 while (choice < ENTRY_CHOICE || choice > QUIT_CHOICE)
                     {
-                        cout << "Enter choice: ";
+                        cout << "\nEnter choice: ";
                         cin >> choice;
 
                         if (choice < ENTRY_CHOICE || choice > QUIT_CHOICE)
                             {
-                                cout << "Invalid input. Enter values 1 through 4.\n";
+                                cout << "\nInvalid input. Enter values 1 through 4.\n";
                             }
                     }
 
@@ -198,31 +198,31 @@ int main()
 
                     if (occupiedSpaces >= totalCapacity)
                         {
-                            cout << "Parking lot is full!\n";
+                            cout << "\nParking lot is full!\n";
                         }
                     else
                     {
-                        cout << "Enter one letter to verify your status:\n";
+                        cout << "\nEnter one letter to verify your status:\n";
                         cout << "S for Student, E for Employee, or V for Visitor: ";
                         cin >> driver;
 
                         if (driver == 'S' || driver == 's' || driver == 'E' || driver == 'e' || driver == 'V' || driver == 'v')
-                            cout << "You have chosen " << driver << " driver status.\n";
+                            cout << "\nYou have chosen " << driver << " driver status.\n";
                         else
-                            cout << "Incorrect input! Please only choose the letters: S, E, or V.\n";
+                            cout << "\nIncorrect input! Please only choose the letters: S, E, or V.\n";
 
                         // ================= STUDENT OPTION =================
                         if (driver == 'S' || driver == 's')
                             {
                                 while (!studentPermit)
                                 {
-                                    cout << "Do you have a student permit? Enter 1 for Yes or 0 for No: ";
+                                    cout << "\nDo you have a student permit? Enter 1 for Yes or 0 for No: ";
                                     cin >> input;
 
                                     if (input == 1)
                                         {
                                             studentPermit = true;
-                                            cout << "Access granted.\n";
+                                            cout << "\nAccess granted.\n";
 
                                             do
                                                 {
@@ -236,12 +236,12 @@ int main()
 
                                                     while (zoneChoice < ZONE_1 || zoneChoice > S_EXIT_CHOICE)
                                                         {
-                                                            cout << "Enter your student parking zone: ";
+                                                            cout << "\nEnter your student parking zone: ";
                                                             cin >> zoneChoice;
 
                                                             if (zoneChoice < ZONE_1 || zoneChoice > S_EXIT_CHOICE)
                                                             {
-                                                                cout << "Invalid input. Enter values 1 through 5.\n";
+                                                                cout << "\nInvalid input. Enter values 1 through 5.\n";
                                                             }
                                                         }
 
@@ -250,33 +250,33 @@ int main()
                                                         {
                                                             if (stuSpace1 > 0 && stuSpace1 <= 175)
                                                                 {
-                                                                    cout << "Space available: " << stuSpace1 << endl;
+                                                                    cout << "\nSpace available: " << stuSpace1 << endl;
                                                                     cout << "Park in Student Zone 1.\n";
 
                                                                     stuPark1++;
                                                                     stuSpace1--;
                                                                     studentsTotal += studentFee;
                                                                     
-                                                                    cout << "Your total is: $" << studentFee << endl;
-                                                                    cout << "Used space: " << stuPark1 << endl;
+                                                                    cout << "\nYour total is: $" << studentFee << endl;
+                                                                    cout << "\nUsed space: " << stuPark1 << endl;
                                                                     cout << "Remaining spaces: " << stuSpace1 << endl;
                                                                 }
                                                             else if (stuPark1 == 175 && (stuSpace2 > 0 && stuSpace2 <= 175))
                                                                 {
-                                                                    cout << "Zone 1 is full. Overflow space available in Zone 2: " << stuSpace2 << endl;
+                                                                    cout << "\nZone 1 is full. Overflow space available in Zone 2: " << stuSpace2 << endl;
                                                                     cout << "Park in Student Zone 2.\n";
 
                                                                     stuPark2++;
                                                                     stuSpace2--;
                                                                     studentsTotal += studentFee;
 
-                                                                    cout << "Your total is: $" << studentFee << endl;
-                                                                    cout << "Used space: " << stuPark2 << endl;
+                                                                    cout << "\nYour total is: $" << studentFee << endl;
+                                                                    cout << "\nUsed space: " << stuPark2 << endl;
                                                                     cout << "Remaining spaces: " << stuSpace2 << endl;
                                                                 }
                                                             else
                                                                 {
-                                                                    cout << "No student parking available.\n";
+                                                                    cout << "\nNo student parking available.\n";
                                                                     deniedStudents++;
                                                                 }
                                                         }
@@ -286,7 +286,7 @@ int main()
                                                         {
                                                             while (!disabledPermit)
                                                             {
-                                                                cout << "Do you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
+                                                                cout << "\nDo you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
                                                                 cin >> input;
 
                                                                 if (input == 1)
@@ -294,45 +294,45 @@ int main()
                                                                         disabledPermit = true;
                                                                         if (stuSpace1h > 0 && stuSpace1h <= 5)
                                                                             {
-                                                                                cout << "Space available: " << stuSpace1h << endl;
+                                                                                cout << "\nSpace available: " << stuSpace1h << endl;
                                                                                 cout << "Park in Student Handicap Zone 1.\n";
 
                                                                                 stuPark1h++;
                                                                                 stuSpace1h--;
                                                                                 studentsTotal += studentFee;
 
-                                                                                cout << "Your total is: $" << studentFee << endl;
-                                                                                cout << "Used space: " << stuPark1h << endl;
+                                                                                cout << "\nYour total is: $" << studentFee << endl;
+                                                                                cout << "\nUsed space: " << stuPark1h << endl;
                                                                                 cout << "Remaining spaces: " << stuSpace1h << endl;
                                                                             }
                                                                         else if (stuPark1h == 5 && (stuSpace2h > 0 && stuSpace2h <= 5))
                                                                             {
-                                                                                cout << "Zone 1H is full. Overflow space available in Zone 2H: " << stuSpace2h << endl;
+                                                                                cout << "\nZone 1H is full. Overflow space available in Zone 2H: " << stuSpace2h << endl;
                                                                                 cout << "Park in Student Handicap Zone 2.\n";
 
                                                                                 stuPark2h++;
                                                                                 stuSpace2h--;
                                                                                 studentsTotal += studentFee;
 
-                                                                                cout << "Your total is: $" << studentFee << endl;
-                                                                                cout << "Used space: " << stuPark2h << endl;
+                                                                                cout << "\nYour total is: $" << studentFee << endl;
+                                                                                cout << "\nUsed space: " << stuPark2h << endl;
                                                                                 cout << "Remaining spaces: " << stuSpace2h << endl;
                                                                             }
                                                                         else
                                                                             {
-                                                                                cout << "No student handicap parking available.\n";
+                                                                                cout << "\nNo student handicap parking available.\n";
                                                                                 deniedStudents_h++;
                                                                             }
                                                                     }
                                                                 else if (input == 0)
                                                                     {
-                                                                        cout << "You cannot park in the handicap area.\n";
+                                                                        cout << "\nYou cannot park in the handicap area.\n";
                                                                         cout << "Please choose Zones 1 or 2 (choices 1 or 3) on the menu for student parking.\n";
                                                                         break;
                                                                     }
                                                                 else
                                                                     {
-                                                                        cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                                        cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                                                     }
                                                             }
                                                         }
@@ -342,33 +342,33 @@ int main()
                                                         {
                                                             if (stuSpace2 > 0 && stuSpace2 <= 175)
                                                                 {
-                                                                    cout << "Space available: " << stuSpace2 << endl;
+                                                                    cout << "\nSpace available: " << stuSpace2 << endl;
                                                                     cout << "Park in Student Zone 2.\n";
 
                                                                     stuPark2++;
                                                                     stuSpace2--;
                                                                     studentsTotal += studentFee;
 
-                                                                    cout << "Your total is: $" << studentFee << endl;
-                                                                    cout << "Used space: " << stuPark2 << endl;
+                                                                    cout << "\nYour total is: $" << studentFee << endl;
+                                                                    cout << "\nUsed space: " << stuPark2 << endl;
                                                                     cout << "Remaining spaces: " << stuSpace2 << endl;
                                                                 }
                                                             else if (stuPark2 == 175 && (stuSpace1 > 0 && stuSpace1 <= 175))
                                                                 {
-                                                                    cout << "Zone 2 is full. Overflow space available in Zone 1: " << stuSpace1 << endl;
+                                                                    cout << "\nZone 2 is full. Overflow space available in Zone 1: " << stuSpace1 << endl;
                                                                     cout << "Park in Student Zone 1.\n";
 
                                                                     stuPark1++;
                                                                     stuSpace1--;
                                                                     studentsTotal += studentFee;
 
-                                                                    cout << "Your total is: $" << studentFee << endl;
-                                                                    cout << "Used space: " << stuPark1 << endl;
+                                                                    cout << "\nYour total is: $" << studentFee << endl;
+                                                                    cout << "\nUsed space: " << stuPark1 << endl;
                                                                     cout << "Remaining spaces: " << stuSpace1 << endl;
                                                                 }
                                                             else
                                                                 {
-                                                                    cout << "No student parking available.\n";
+                                                                    cout << "\nNo student parking available.\n";
                                                                     deniedStudents++;
                                                                 }
                                                         }
@@ -378,7 +378,7 @@ int main()
                                                         {
                                                             while (!disabledPermit)
                                                             {
-                                                                cout << "Do you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
+                                                                cout << "\nDo you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
                                                                 cin >> input;
 
                                                                 if (input == 1)
@@ -387,49 +387,49 @@ int main()
 
                                                                         if (stuSpace2h > 0 && stuSpace2h <= 5)
                                                                             {
-                                                                                cout << "Space available: " << stuSpace2h << endl;
+                                                                                cout << "\nSpace available: " << stuSpace2h << endl;
                                                                                 cout << "Park in Student Handicap Zone 2.\n";
 
                                                                                 stuPark2h++;
                                                                                 stuSpace2h--;
                                                                                 studentsTotal += studentFee;
 
-                                                                                cout << "Your total is: $" << studentFee << endl;
-                                                                                cout << "Used space: " << stuPark2h << endl;
+                                                                                cout << "\nYour total is: $" << studentFee << endl;
+                                                                                cout << "\nUsed space: " << stuPark2h << endl;
                                                                                 cout << "Remaining spaces: " << stuSpace2h << endl;
                                                                             }
 
                                                                         else if (stuPark2h == 5 && (stuSpace1h > 0 && stuSpace1h <= 5))
                                                                             {
-                                                                                cout << "Zone 2H is full. Overflow space available in Zone 1H: " << stuSpace1h << endl;
+                                                                                cout << "\nZone 2H is full. Overflow space available in Zone 1H: " << stuSpace1h << endl;
                                                                                 cout << "Park in Student Handicap Zone 1.\n";
 
                                                                                 stuPark1h++;
                                                                                 stuSpace1h--;
                                                                                 studentsTotal += studentFee;
 
-                                                                                cout << "Your total is: $" << studentFee << endl;
-                                                                                cout << "Used space: " << stuPark1h << endl;
+                                                                                cout << "\nYour total is: $" << studentFee << endl;
+                                                                                cout << "\nUsed space: " << stuPark1h << endl;
                                                                                 cout << "Remaining spaces: " << stuSpace1h << endl;
                                                                             }
 
                                                                         else
                                                                             {
-                                                                                cout << "No student handicap parking available.\n";
+                                                                                cout << "\nNo student handicap parking available.\n";
                                                                                 deniedStudents_h++;
                                                                             }
                                                                     }
 
                                                                 else if (input == 0)
                                                                     {
-                                                                        cout << "You cannot park in the handicap area.\n";
+                                                                        cout << "\nYou cannot park in the handicap area.\n";
                                                                         cout << "Please choose Zones 1 or 2 (choices 1 or 3) on the menu for student parking.\n";
                                                                         break;
                                                                     }
 
                                                                 else
                                                                     {
-                                                                        cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                                        cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                                                     }
                                                             }
                                                         }
@@ -438,14 +438,14 @@ int main()
 
                                     else if (input == 0)
                                         {
-                                            cout << "Access denied. Student permit required.\n";
+                                            cout << "\nAccess denied. Student permit required.\n";
                                             deniedStudents++;
                                             break;
                                         }
 
                                     else
                                         {
-                                            cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                            cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                         }
                                 }
                             }
@@ -455,13 +455,13 @@ int main()
                             {
                                 while (!employeePermit)
                                     {
-                                        cout << "Do you have your employee permit? Enter 1 for Yes or 0 for No: ";
+                                        cout << "\nDo you have your employee permit? Enter 1 for Yes or 0 for No: ";
                                         cin >> input;
 
                                         if (input == 1)
                                             {
                                                 employeePermit = true;
-                                                cout << "Access granted.\n";
+                                                cout << "\nAccess granted.\n";
 
                                                 do
                                                     {
@@ -479,12 +479,12 @@ int main()
 
                                                         while (zoneChoice < ZONE_3 || zoneChoice > E_EXIT_CHOICE)
                                                             {
-                                                                cout << "Enter your employee parking zone: ";
+                                                                cout << "\nEnter your employee parking zone: ";
                                                                 cin >> zoneChoice;
 
                                                                 if (zoneChoice < ZONE_3 || zoneChoice > E_EXIT_CHOICE)
                                                                     {
-                                                                        cout << "Invalid input. Enter values 1 through 9.\n";
+                                                                        cout << "\nInvalid input. Enter values 1 through 9.\n";
                                                                     }
                                                             }
 
@@ -493,35 +493,35 @@ int main()
                                                             {
                                                                 if (empSpace3 > 0 && empSpace3 <= 65)
                                                                     {
-                                                                        cout << "Space available: " << empSpace3 << endl;
+                                                                        cout << "\nSpace available: " << empSpace3 << endl;
                                                                         cout << "Park in Employee Zone 3.\n";
 
                                                                         empPark3++;
                                                                         empSpace3--;
                                                                         employeeTotal += employeeFee;
 
-                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                        cout << "Used space: " << empPark3 << endl;
+                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                        cout << "\nUsed space: " << empPark3 << endl;
                                                                         cout << "Remaining spaces: " << empSpace3 << endl;
                                                                     }
 
                                                                 else if (empPark3 == 65 && (empSpace4 > 0 && empSpace4 <= 65))
                                                                     {
-                                                                        cout << "Zone 3 is full. Overflow space available in Zone 4: " << empSpace4 << endl;
+                                                                        cout << "\nZone 3 is full. Overflow space available in Zone 4: " << empSpace4 << endl;
                                                                         cout << "Park in Employee Zone 4.\n";
 
                                                                         empPark4++;
                                                                         empSpace4--;
                                                                         employeeTotal += employeeFee;
 
-                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                        cout << "Used space: " << empPark4 << endl;
+                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                        cout << "\nUsed space: " << empPark4 << endl;
                                                                         cout << "Remaining spaces: " << empSpace4 << endl;
                                                                         }
 
                                                                 else
                                                                     {
-                                                                        cout << "No employee parking available.\n";
+                                                                        cout << "\nNo employee parking available.\n";
                                                                         deniedEmployees++;
                                                                     }
                                                             }
@@ -531,7 +531,7 @@ int main()
                                                             {
                                                                 while (!disabledPermit)
                                                                     {
-                                                                        cout << "Do you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
+                                                                        cout << "\nDo you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
                                                                         cin >> input;
 
                                                                         if (input == 1)
@@ -540,49 +540,49 @@ int main()
 
                                                                                 if (empSpace3h > 0 && empSpace3h <= 5)
                                                                                     {
-                                                                                        cout << "Space available: " << empSpace3h << endl;
+                                                                                        cout << "\nSpace available: " << empSpace3h << endl;
                                                                                         cout << "Park in Employee Handicap Zone 3.\n";
 
                                                                                         empPark3h++;
                                                                                         empSpace3h--;
                                                                                         employeeTotal += employeeFee;
 
-                                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                                        cout << "Used space: " << empPark3h << endl;
+                                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                        cout << "\nUsed space: " << empPark3h << endl;
                                                                                         cout << "Remaining spaces: " << empSpace3h << endl;
                                                                                     }
 
                                                                                 else if (empPark3h == 5 && (empSpace4h > 0 && empSpace4h <= 5))
                                                                                     {
-                                                                                        cout << "Zone 3H is full. Overflow space available in Zone 4H: " << empSpace4h << endl;
+                                                                                        cout << "\nZone 3H is full. Overflow space available in Zone 4H: " << empSpace4h << endl;
                                                                                         cout << "Park in Employee Handicap Zone 4.\n";
 
                                                                                         empPark4h++;
                                                                                         empSpace4h--;
                                                                                         employeeTotal += employeeFee;
 
-                                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                                        cout << "Used space: " << empPark4h << endl;
+                                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                        cout << "\nUsed space: " << empPark4h << endl;
                                                                                         cout << "Remaining spaces: " << empSpace4h << endl;
                                                                                     }
 
                                                                                 else
                                                                                     {
-                                                                                        cout << "No employee handicap parking available.\n";
+                                                                                        cout << "\nNo employee handicap parking available.\n";
                                                                                         deniedEmployees_h++;
                                                                                     }
                                                                             }
 
                                                                         else if (input == 0)
                                                                             {
-                                                                                cout << "You cannot park in the handicap area.\n";
+                                                                                cout << "\nYou cannot park in the handicap area.\n";
                                                                                 cout << "Please choose Zones 3 or 4 (choices 1 or 5) on the menu for employee parking.\n";
                                                                                 break;
                                                                             }
 
                                                                         else
                                                                             {
-                                                                                cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                                                cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                                                             }
                                                                     }
                                                             }
@@ -592,7 +592,7 @@ int main()
                                                             {
                                                                 while (!executivePermit)
                                                                     {
-                                                                        cout << "Do you have a permit for executive parking? Enter 1 for Yes or 0 for No: ";
+                                                                        cout << "\nDo you have a permit for executive parking? Enter 1 for Yes or 0 for No: ";
                                                                         cin >> input;
                                                                         
                                                                         if (input == 1)
@@ -601,35 +601,35 @@ int main()
 
                                                                                 if (exeSpace3 > 0 && exeSpace3 <= 10)
                                                                                     {
-                                                                                        cout << "Space available: " << exeSpace3 << endl;
+                                                                                        cout << "\nSpace available: " << exeSpace3 << endl;
                                                                                         cout << "Park in VIP Executive Zone 3.\n";
 
                                                                                         exePark3++;
                                                                                         exeSpace3--;
                                                                                         employeeTotal += employeeFee;
 
-                                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                                        cout << "Used space: " << exePark3 << endl;
+                                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                        cout << "\nUsed space: " << exePark3 << endl;
                                                                                         cout << "Remaining spaces: " << exeSpace3 << endl;
                                                                                     }
 
                                                                                 else if (exePark3 == 10 && (exeSpace4 > 0 && exeSpace4 <= 10))
                                                                                     {
-                                                                                        cout << "Zone 3EX is full. Overflow space available in Zone 4EX: " << exeSpace4 << endl;
+                                                                                        cout << "\nZone 3EX is full. Overflow space available in Zone 4EX: " << exeSpace4 << endl;
                                                                                         cout << "Park in VIP Executive Zone 4.\n";
 
                                                                                         exePark4++;
                                                                                         exeSpace4--;
                                                                                         employeeTotal += employeeFee;
 
-                                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                                        cout << "Used space: " << exePark4 << endl;
+                                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                        cout << "\nUsed space: " << exePark4 << endl;
                                                                                         cout << "Remaining spaces: " << exeSpace4 << endl;
                                                                                     }
 
                                                                                 else
                                                                                     {
-                                                                                        cout << "No executive parking available.\n";
+                                                                                        cout << "\nNo executive parking available.\n";
                                                                                         deniedEmployees++;
                                                                                     }
                                                                             }
@@ -644,7 +644,7 @@ int main()
 
                                                                         else
                                                                             {
-                                                                                cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                                                cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                                                             }
                                                                     }
                                                             }
@@ -654,7 +654,7 @@ int main()
                                                             {
                                                                 while (!executivePermit)
                                                                     {
-                                                                        cout << "Do you have a permit for executive parking? Enter 1 for Yes or 0 for No: ";
+                                                                        cout << "\nDo you have a permit for executive parking? Enter 1 for Yes or 0 for No: ";
                                                                         cin >> input;
 
                                                                         if (input == 1)
@@ -662,7 +662,7 @@ int main()
                                                                                 executivePermit = true;
                                                                                 while (!disabledPermit)
                                                                                     {
-                                                                                        cout << "Do you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
+                                                                                        cout << "\nDo you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
                                                                                         cin >> input;
 
                                                                                         if (input == 1)
@@ -670,56 +670,56 @@ int main()
                                                                                                 disabledPermit = true;
                                                                                                 if (exeSpace3h > 0 && exeSpace3h <= 5)
                                                                                                     {
-                                                                                                        cout << "Space available: " << exeSpace3h << endl;
+                                                                                                        cout << "\nSpace available: " << exeSpace3h << endl;
                                                                                                         cout << "Park in VIP Executive Handicap Zone 3.\n";
 
                                                                                                         exePark3h++;
                                                                                                         exeSpace3h--;
                                                                                                         employeeTotal += employeeFee;
 
-                                                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                                                        cout << "Used space: " << exePark3h << endl;
+                                                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                                        cout << "\nUsed space: " << exePark3h << endl;
                                                                                                         cout << "Remaining spaces: " << exeSpace3h << endl;
                                                                                                     }
 
                                                                                                 else if (exePark3h == 5 && (exeSpace4h > 0 && exeSpace4h <= 5))
                                                                                                     {
-                                                                                                        cout << "Zone 3EXH is full. Overflow space available in Zone 4EXH: " << exeSpace4h << endl;
+                                                                                                        cout << "\nZone 3EXH is full. Overflow space available in Zone 4EXH: " << exeSpace4h << endl;
                                                                                                         cout << "Park in VIP Executive Handicap Zone 4.\n";
 
                                                                                                         exePark4h++;
                                                                                                         exeSpace4h--;
                                                                                                         employeeTotal += employeeFee;
 
-                                                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                                                        cout << "Used space: " << exePark4h << endl;
+                                                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                                        cout << "\nUsed space: " << exePark4h << endl;
                                                                                                         cout << "Remaining spaces: " << exeSpace4h << endl;
                                                                                                     }
 
                                                                                                 else
                                                                                                     {
-                                                                                                        cout << "No executive handicap parking available.\n";
+                                                                                                        cout << "\nNo executive handicap parking available.\n";
                                                                                                         deniedEmployees_h++;
                                                                                                     }
                                                                                             }
 
                                                                                         else if (input == 0)
                                                                                             {
-                                                                                                cout << "You cannot park in the executive handicap area.\n";
+                                                                                                cout << "\nYou cannot park in the executive handicap area.\n";
                                                                                                 cout << "Please choose Zones 3EX or 4EX (choices 3 or 7) on the menu for employee parking.\n";
                                                                                                 break;
                                                                                             }
 
                                                                                         else
                                                                                             {
-                                                                                            cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                                                            cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                                                                             }
                                                                                     }
                                                                             }
 
                                                                         else if (input == 0)
                                                                             {
-                                                                                cout << "You cannot park in the executive area.\n";
+                                                                                cout << "\nYou cannot park in the executive area.\n";
                                                                                 cout << "Please choose any of the remaining choices (excluding 3, 4, 7, & 8)\n";
                                                                                 cout << "on the menu for employee parking.\n";
                                                                                 break;
@@ -727,7 +727,7 @@ int main()
 
                                                                         else
                                                                             {
-                                                                                cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                                                cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                                                             }
                                                                     }
                                                             }
@@ -737,35 +737,35 @@ int main()
                                                             {
                                                                 if (empSpace4 > 0 && empSpace4 <= 65)
                                                                     {
-                                                                        cout << "Space available: " << empSpace4 << endl;
+                                                                        cout << "\nSpace available: " << empSpace4 << endl;
                                                                         cout << "Park in Employee Zone 4.\n";
 
                                                                         empPark4++;
                                                                         empSpace4--;
                                                                         employeeTotal += employeeFee;
 
-                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                        cout << "Used space: " << empPark4 << endl;
+                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                        cout << "\nUsed space: " << empPark4 << endl;
                                                                         cout << "Remaining spaces: " << empSpace4 << endl;
                                                                     }
 
                                                                 else if (empPark4 == 65 && (empSpace3 > 0 && empSpace3 <= 65))
                                                                     {
-                                                                        cout << "Zone 4 is full. Overflow space available in Zone 3: " << empSpace3 << endl;
+                                                                        cout << "\nZone 4 is full. Overflow space available in Zone 3: " << empSpace3 << endl;
                                                                         cout << "Park in Employee Zone 3.\n";
 
                                                                         empPark3++;
                                                                         empSpace3--;
                                                                         employeeTotal += employeeFee;
 
-                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                        cout << "Used space: " << empPark3 << endl;
+                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                        cout << "\nUsed space: " << empPark3 << endl;
                                                                         cout << "Remaining spaces: " << empSpace3 << endl;
                                                                     }
 
                                                                 else
                                                                     {
-                                                                        cout << "No employee parking available.\n";
+                                                                        cout << "\nNo employee parking available.\n";
                                                                         deniedEmployees++;
                                                                     }
                                                             }
@@ -775,7 +775,7 @@ int main()
                                                             {
                                                                 while (!disabledPermit)
                                                                 {
-                                                                    cout << "Do you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
+                                                                    cout << "\nDo you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
                                                                     cin >> input;
                                                                 
                                                                     if (input == 1)
@@ -784,49 +784,49 @@ int main()
 
                                                                             if (empSpace4h > 0 && empSpace4h <= 5)
                                                                                 {
-                                                                                    cout << "Space available: " << empSpace4h << endl;
+                                                                                    cout << "\nSpace available: " << empSpace4h << endl;
                                                                                     cout << "Park in Employee Handicap Zone 4.\n";
 
                                                                                     empPark4h++;
                                                                                     empSpace4h--;
                                                                                     employeeTotal += employeeFee;
 
-                                                                                    cout << "Your total is: $" << employeeFee << endl;
-                                                                                    cout << "Used space: " << empPark4h << endl;
+                                                                                    cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                    cout << "\nUsed space: " << empPark4h << endl;
                                                                                     cout << "Remaining spaces: " << empSpace4h << endl;
                                                                                 }
 
                                                                             else if (empPark4h == 5 && (empSpace3h > 0 && empSpace3h <= 5))
                                                                                 {
-                                                                                    cout << "Zone 4H is full. Overflow space available in Zone 3H: " << empSpace3h << endl;
+                                                                                    cout << "\nZone 4H is full. Overflow space available in Zone 3H: " << empSpace3h << endl;
                                                                                     cout << "Park in Employee Handicap Zone 3.\n";
 
                                                                                     empPark3h++;
                                                                                     empSpace3h--;
                                                                                     employeeTotal += employeeFee;
 
-                                                                                    cout << "Your total is: $" << employeeFee << endl;
-                                                                                    cout << "Used space: " << empPark3h << endl;
+                                                                                    cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                    cout << "\nUsed space: " << empPark3h << endl;
                                                                                     cout << "Remaining spaces: " << empSpace3h << endl;
                                                                                 }
 
                                                                             else
                                                                                 {
-                                                                                    cout << "No employee handicap parking available.\n";
+                                                                                    cout << "\nNo employee handicap parking available.\n";
                                                                                     deniedEmployees_h++;
                                                                                 }
                                                                         }
 
                                                                     else if (input == 0)
                                                                         {
-                                                                            cout << "You cannot park in the handicap area.\n";
+                                                                            cout << "\nYou cannot park in the handicap area.\n";
                                                                             cout << "Please choose Zones 3 or 4 (choices 1 or 5) on the menu for employee parking.\n";
                                                                             break;
                                                                         }
 
                                                                     else
                                                                         {
-                                                                            cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                                            cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                                                         }
                                                                 }
                                                             }
@@ -836,7 +836,7 @@ int main()
                                                         {
                                                                 while (!executivePermit)
                                                                     {
-                                                                        cout << "Do you have a permit for executive parking? Enter 1 for Yes or 0 for No: ";
+                                                                        cout << "\nDo you have a permit for executive parking? Enter 1 for Yes or 0 for No: ";
                                                                         cin >> input;
 
                                                                         if (input == 1)
@@ -845,42 +845,42 @@ int main()
 
                                                                                 if (exeSpace4 > 0 && exeSpace4 <= 10)
                                                                                     {
-                                                                                        cout << "Space available: " << exeSpace4 << endl;
+                                                                                        cout << "\nSpace available: " << exeSpace4 << endl;
                                                                                         cout << "Park in VIP Executive Zone 4.\n";
 
                                                                                         exePark4++;
                                                                                         exeSpace4--;
                                                                                         employeeTotal += employeeFee;
 
-                                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                                        cout << "Used space: " << exePark4 << endl;
+                                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                        cout << "\nUsed space: " << exePark4 << endl;
                                                                                         cout << "Remaining spaces: " << exeSpace4 << endl;
                                                                                     }
 
                                                                                 else if (exePark4 == 10 && (exeSpace3 > 0 && exeSpace3 <= 10))
                                                                                     {
-                                                                                        cout << "Zone 4EX is full. Overflow space available in Zone 3EX: " << exeSpace3 << endl;
+                                                                                        cout << "\nZone 4EX is full. Overflow space available in Zone 3EX: " << exeSpace3 << endl;
                                                                                         cout << "Park in VIP Executive Zone 3.\n";
 
                                                                                         exePark3++;
                                                                                         exeSpace3--;
                                                                                         employeeTotal += employeeFee;
 
-                                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                                        cout << "Used space: " << exePark3 << endl;
+                                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                        cout << "\nUsed space: " << exePark3 << endl;
                                                                                         cout << "Remaining spaces: " << exeSpace3 << endl;
                                                                                     }
 
                                                                                 else
                                                                                     {
-                                                                                        cout << "No executive parking available.\n";
+                                                                                        cout << "\nNo executive parking available.\n";
                                                                                         deniedEmployees++;
                                                                                     }
                                                                             }
 
                                                                         else if (input == 0)
                                                                             {
-                                                                                cout << "You cannot park in the executive area.\n";
+                                                                                cout << "\nYou cannot park in the executive area.\n";
                                                                                 cout << "Please choose any of the remaining choices (excluding 3, 4, 7, & 8)\n";
                                                                                 cout << "on the menu for employee parking.\n";
                                                                                 break;
@@ -888,7 +888,7 @@ int main()
 
                                                                         else
                                                                             {
-                                                                                cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                                                cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                                                             }
                                                                     }
                                                             }
@@ -898,7 +898,7 @@ int main()
                                                             {
                                                                 while (!executivePermit)
                                                                     {
-                                                                        cout << "Do you have a permit for executive parking? Enter 1 for Yes or 0 for No: ";
+                                                                        cout << "\nDo you have a permit for executive parking? Enter 1 for Yes or 0 for No: ";
                                                                         cin >> input;
 
                                                                         if (input == 1)
@@ -906,7 +906,7 @@ int main()
                                                                                 executivePermit = true;
                                                                                 while (!disabledPermit)
                                                                                     {
-                                                                                        cout << "Do you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
+                                                                                        cout << "\nDo you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
                                                                                         cin >> input;
 
                                                                                         if (input == 1)
@@ -915,56 +915,56 @@ int main()
 
                                                                                                 if (exeSpace4h > 0 && exeSpace4h <= 5)
                                                                                                     {
-                                                                                                        cout << "Space available: " << exeSpace4h << endl;
+                                                                                                        cout << "\nSpace available: " << exeSpace4h << endl;
                                                                                                         cout << "Park in VIP Executive Handicap Zone 4.\n";
 
                                                                                                         exePark4h++;
                                                                                                         exeSpace4h--;
                                                                                                         employeeTotal += employeeFee;
 
-                                                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                                                        cout << "Used space: " << exePark4h << endl;
+                                                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                                        cout << "\nUsed space: " << exePark4h << endl;
                                                                                                         cout << "Remaining spaces: " << exeSpace4h << endl;
                                                                                                     }
 
                                                                                                 else if (exePark4h == 5 && (exeSpace3h > 0 && exeSpace3h <= 5))
                                                                                                     {
-                                                                                                        cout << "Zone 4EXH is full. Overflow space available in Zone 3EXH: " << exeSpace3h << endl;
+                                                                                                        cout << "\nZone 4EXH is full. Overflow space available in Zone 3EXH: " << exeSpace3h << endl;
                                                                                                         cout << "Park in VIP Executive Handicap Zone 3.\n";
                                                                                                         
                                                                                                         exePark3h++;
                                                                                                         exeSpace3h--;
                                                                                                         employeeTotal += employeeFee;
 
-                                                                                                        cout << "Your total is: $" << employeeFee << endl;
-                                                                                                        cout << "Used space: " << exePark3h << endl;
+                                                                                                        cout << "\nYour total is: $" << employeeFee << endl;
+                                                                                                        cout << "\nUsed space: " << exePark3h << endl;
                                                                                                         cout << "Remaining spaces: " << exeSpace3h << endl;
                                                                                                     }
 
                                                                                                 else
                                                                                                     {
-                                                                                                        cout << "No executive handicap parking available.\n";
+                                                                                                        cout << "\nNo executive handicap parking available.\n";
                                                                                                         deniedEmployees_h++;
                                                                                                     }
                                                                                             }
 
                                                                                         else if (input == 0)
                                                                                             {
-                                                                                                cout << "You cannot park in the executive handicap area.\n";
+                                                                                                cout << "\nYou cannot park in the executive handicap area.\n";
                                                                                                 cout << "Please choose Zones 3EX or 4EX (choices 3 or 7) on the menu for employee parking.\n";
                                                                                                 break;
                                                                                             }
 
                                                                                         else
                                                                                             {
-                                                                                                cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                                                                cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                                                                             }
                                                                                     }
                                                                             }
 
                                                                         else if (input == 0)
                                                                             {
-                                                                                cout << "You cannot park in the executive area.\n";
+                                                                                cout << "\nYou cannot park in the executive area.\n";
                                                                                 cout << "Please choose any of the remaining choices (excluding 3, 4, 7, & 8)\n";
                                                                                 cout << "on the menu for employee parking.\n";
                                                                                 break;
@@ -972,7 +972,7 @@ int main()
 
                                                                         else
                                                                             {
-                                                                                cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                                                cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                                                             }
                                                                     }
                                                             }
@@ -981,14 +981,14 @@ int main()
 
                                         else if (input == 0)
                                             {
-                                                cout << "Access denied. Employee permit required.\n";
+                                                cout << "\nAccess denied. Employee permit required.\n";
                                                 deniedEmployees++;
                                                 break;
                                             }
 
                                         else
                                             {
-                                                cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                             }
                                     }
                             }
@@ -996,7 +996,7 @@ int main()
                         // ================= VISITOR OPTION =================
                         if (driver == 'V' || driver == 'v')
                             {
-                                cout << "Visitors may park at this facility for up to 4 hours (240 minutes) with an hourly charge of $2.00.\n";
+                                cout << "\nVisitors may park at this facility for up to 4 hours (240 minutes) with an hourly charge of $2.00.\n";
                                 cout << "Any time interval less than one hour or slightly over the hour time\n";
                                 cout << "(examples: 30 minutes = 0.50 hours and 90 minutes = 1.50 hours)\n";
                                 cout << "will be rounded to next hourly value (examples: 0.50 hour to 1.00 hour\n";
@@ -1004,14 +1004,14 @@ int main()
 
                                 while (!visitorPass)
                                     {
-                                        cout << "Do you plan to park for up to 4 hours or 240 minutes?\n";
+                                        cout << "\nDo you plan to park for up to 4 hours or 240 minutes?\n";
                                         cout << "Enter 1 for Yes or 0 for No: ";
                                         cin >> input;
 
                                         if (input == 1)
                                             {
                                                 visitorPass = true;
-                                                cout << "Access granted.\n";
+                                                cout << "\nAccess granted.\n";
 
                                                 do
                                                     {
@@ -1025,12 +1025,12 @@ int main()
 
                                                         while (zoneChoice < ZONE_5 || zoneChoice > V_EXIT_CHOICE)
                                                             {
-                                                                cout << "Enter your visitor parking zone: ";
+                                                                cout << "\nEnter your visitor parking zone: ";
                                                                 cin >> zoneChoice;
 
                                                                 if (zoneChoice < ZONE_5 || zoneChoice > V_EXIT_CHOICE)
                                                                     {
-                                                                        cout << "Invalid input. Enter values 1 through 3.\n";
+                                                                        cout << "\nInvalid input. Enter values 1 through 3.\n";
                                                                     }
                                                             }
 
@@ -1039,7 +1039,7 @@ int main()
                                                             {
                                                                 if (visSpace5 <= 0)
                                                                     {
-                                                                        cout << "No visitor regular parking available.\n";
+                                                                        cout << "\nNo visitor regular parking available.\n";
                                                                         deniedVisitors++;
                                                                     }
 
@@ -1059,12 +1059,12 @@ int main()
 
                                                                                 while (timeChoice < MINS || timeChoice > RTN)
                                                                                     {
-                                                                                        cout << "Enter your time choice: ";
+                                                                                        cout << "\nEnter your time choice: ";
                                                                                         cin >> timeChoice;
                                                                                     
                                                                                         if (timeChoice < MINS || timeChoice > RTN)
                                                                                             {
-                                                                                                cout << "Invalid input. Enter values 1 through 3.\n";
+                                                                                                cout << "\nInvalid input. Enter values 1 through 3.\n";
                                                                                             }
                                                                                     }
                                                                                 
@@ -1074,13 +1074,13 @@ int main()
                                                                                             {
                                                                                                 do
                                                                                                     {
-                                                                                                        cout << "Enter your approximate time interval of your stay (in minutes): ";
+                                                                                                        cout << "\nEnter your approximate time interval of your stay (in minutes): ";
                                                                                                         cin >> totalTime_mins;
 
                                                                                                         if (totalTime_mins > 0 && totalTime_mins <= 240)
                                                                                                             minutes = totalTime_mins;
                                                                                                         else
-                                                                                                            cout << "Invalid input. Enter minutes greater than 0 and less than or equal to 240.\n";
+                                                                                                            cout << "\nInvalid input. Enter minutes greater than 0 and less than or equal to 240.\n";
                                                                                                     } while (totalTime_mins <= 0 || totalTime_mins > 240);
 
                                                                                                     min2hour = ceil(minutes / 60.0);
@@ -1089,8 +1089,8 @@ int main()
                                                                                                     visSpace5--;
                                                                                                     visitorFeesTotal += visitorsTotal;
 
-                                                                                                    cout << "Your total is: $" << visitorsTotal << endl;
-                                                                                                    cout << "Used space: " << visPark5 << endl;
+                                                                                                    cout << "\nYour total is: $" << visitorsTotal << endl;
+                                                                                                    cout << "\nUsed space: " << visPark5 << endl;
                                                                                                     cout << "Remaining spaces: " << visSpace5 << endl;
                                                                                             }
 
@@ -1098,7 +1098,7 @@ int main()
                                                                                             {
                                                                                                 do
                                                                                                     {
-                                                                                                        cout << "Enter your approximate time interval of your stay.\n";
+                                                                                                        cout << "\nEnter your approximate time interval of your stay.\n";
                                                                                                         cout << "Please report hours in decimal form (Ex. 2.00 hours or 1.50 hours): ";
                                                                                                         cin >> totalTime_hrs;
 
@@ -1106,7 +1106,7 @@ int main()
                                                                                                         hours = totalTime_hrs;
 
                                                                                                         else
-                                                                                                        cout << "Invalid input. Enter hours greater than 0.00 and less than or equal to 4.00.\n";
+                                                                                                        cout << "\nInvalid input. Enter hours greater than 0.00 and less than or equal to 4.00.\n";
 
                                                                                                     } while (totalTime_hrs <= 0.00 || totalTime_hrs > 4.00);
 
@@ -1115,8 +1115,8 @@ int main()
                                                                                                 visSpace5--;
                                                                                                 visitorFeesTotal += visitorsTotal;
 
-                                                                                                cout << "Your total is: $" << visitorsTotal << endl;
-                                                                                                cout << "Used space: " << visPark5 << endl;
+                                                                                                cout << "\nYour total is: $" << visitorsTotal << endl;
+                                                                                                cout << "\nUsed space: " << visPark5 << endl;
                                                                                                 cout << "Remaining spaces: " << visSpace5 << endl;
                                                                                             }
                                                                                     }
@@ -1129,7 +1129,7 @@ int main()
                                                             {
                                                                 while (!disabledPermit)
                                                                     {
-                                                                        cout << "Do you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
+                                                                        cout << "\nDo you have a permit for handicap parking? Enter 1 for Yes or 0 for No: ";
                                                                         cin >> input;
 
                                                                         if (input == 1)
@@ -1138,7 +1138,7 @@ int main()
 
                                                                                 if (visSpace5h <= 0)
                                                                                     {
-                                                                                        cout << "No visitor handicap parking available.\n";
+                                                                                        cout << "\nNo visitor handicap parking available.\n";
                                                                                         deniedVisitors_h++;
                                                                                     }
 
@@ -1158,12 +1158,12 @@ int main()
 
                                                                                                 while (timeChoice < MINS || timeChoice > RTN)
                                                                                                     {
-                                                                                                        cout << "Enter your time choice: ";
+                                                                                                        cout << "\nEnter your time choice: ";
                                                                                                         cin >> timeChoice;
 
                                                                                                         if (timeChoice < MINS || timeChoice > RTN)
                                                                                                             {
-                                                                                                                cout << "Invalid input. Enter values 1 through 3.\n";
+                                                                                                                cout << "\nInvalid input. Enter values 1 through 3.\n";
                                                                                                             }
                                                                                                     }
                                                                                                 
@@ -1173,14 +1173,14 @@ int main()
                                                                                                             {
                                                                                                                 do
                                                                                                                     {
-                                                                                                                        cout << "Enter your approximate time interval of your stay (in minutes): ";
+                                                                                                                        cout << "\nEnter your approximate time interval of your stay (in minutes): ";
                                                                                                                         cin >> totalTime_mins;
 
                                                                                                                         if (totalTime_mins > 0 && totalTime_mins <= 240)
                                                                                                                             minutes = totalTime_mins;
 
                                                                                                                         else
-                                                                                                                            cout << "Invalid input. Enter minutes greater than 0 and less than or equal to 240.\n";
+                                                                                                                            cout << "\nInvalid input. Enter minutes greater than 0 and less than or equal to 240.\n";
                                                                                                                     } while (totalTime_mins <= 0 || totalTime_mins > 240);
 
                                                                                                                     min2hour = ceil(minutes / 60.0);
@@ -1189,8 +1189,8 @@ int main()
                                                                                                                     visSpace5h--;
                                                                                                                     visitorFeesTotal += visitorsTotal;
 
-                                                                                                                    cout << "Your total is: $" << visitorsTotal << endl;
-                                                                                                                    cout << "Used space: " << visPark5h << endl;
+                                                                                                                    cout << "\nYour total is: $" << visitorsTotal << endl;
+                                                                                                                    cout << "\nUsed space: " << visPark5h << endl;
                                                                                                                     cout << "Remaining spaces: " << visSpace5h << endl;
                                                                                                             }
 
@@ -1198,7 +1198,7 @@ int main()
                                                                                                             {
                                                                                                                 do
                                                                                                                     {
-                                                                                                                        cout << "Enter your approximate time interval of your stay.\n";
+                                                                                                                        cout << "\nEnter your approximate time interval of your stay.\n";
                                                                                                                         cout << "Please report hours in decimal form (Ex. 2.00 hours or 1.50 hours): ";
                                                                                                                         cin >> totalTime_hrs;
 
@@ -1206,7 +1206,7 @@ int main()
                                                                                                                             hours = totalTime_hrs;
 
                                                                                                                         else
-                                                                                                                            cout << "Invalid input. Enter hours greater than 0.00 and less than or equal to 4.00.\n";
+                                                                                                                            cout << "\nInvalid input. Enter hours greater than 0.00 and less than or equal to 4.00.\n";
                                                                                                                     } while (totalTime_hrs <= 0.00 || totalTime_hrs > 4.00);
 
                                                                                                                     visitorsTotal = ceil(hours) * visitorsFee;
@@ -1214,8 +1214,8 @@ int main()
                                                                                                                     visSpace5h--;
                                                                                                                     visitorFeesTotal += visitorsTotal;
 
-                                                                                                                    cout << "Your total is: $" << visitorsTotal << endl;
-                                                                                                                    cout << "Used space: " << visPark5h << endl;
+                                                                                                                    cout << "\nYour total is: $" << visitorsTotal << endl;
+                                                                                                                    cout << "\nUsed space: " << visPark5h << endl;
                                                                                                                     cout << "Remaining spaces: " << visSpace5h << endl;
                                                                                                             }
                                                                                                     }
@@ -1225,14 +1225,14 @@ int main()
 
                                                                         else if (input == 0)
                                                                             {
-                                                                                cout << "You cannot park in the handicap area.\n";
+                                                                                cout << "\nYou cannot park in the handicap area.\n";
                                                                                 cout << "Please choose Zone 5 (choice 1) on the menu for visitor parking.\n";
                                                                                 break;
                                                                             }
 
                                                                         else
                                                                             {
-                                                                                cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                                                cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                                                             }
                                                                     }
                                                             }
@@ -1242,13 +1242,13 @@ int main()
                                         else if (input == 0)
                                             {
                                                 deniedVisitors++;
-                                                cout << "Access denied. Visitors may only park for 4.00 hours or less.\n";
+                                                cout << "\nAccess denied. Visitors may only park for 4.00 hours or less.\n";
                                                 break;
                                             }
 
                                         else
                                             {
-                                                cout << "Invalid input! Please enter a number (0 or 1).\n";
+                                                cout << "\nInvalid input! Please enter a number (0 or 1).\n";
                                             }
                                     }
                             }
@@ -1308,14 +1308,14 @@ int main()
 // -------------------------------------------------------------------------
                 if (choice == STATUS_CHOICE)
                     {
-                        cout << "This option is only accessible to campus parking staff.\n";
-                        cout << "Do you work for the campus parking department and possess a special employee parking permit?\n";
+                        cout << "\nThis option is only accessible to campus parking staff.\n";
+                        cout << "\nDo you work for the campus parking department and possess a special employee parking permit?\n";
                         cout << "Enter 1 for Yes or 0 for No: ";
                         cin >> parkingStaffpermit;
 
                         if (parkingStaffpermit == true)
                             {
-                                cout << "Access granted.\n";
+                                cout << "\nAccess granted.\n";
                                 cout << "\nCurrent Parking Status and Revenue Report:\n";
                                 cout << "+--------------------------+---------------------+\n";
                                 cout << "| Occupied Parking Spaces: |" << right << setw(12) << occupiedSpaces << right << setw(10) << " |" << endl;
@@ -1341,8 +1341,8 @@ int main()
 
                         else
                             {
-                                cout << "Access denied.\n";
-                                cout << "Only parking staff can access the information displayed in this option.\n";
+                                cout << "\nAccess denied.\n";
+                                cout << "\nOnly parking staff can access the information displayed in this option.\n";
                                 cout << "Please choose option 1 for parking information or option 4 to terminate the program.\n";
                             }
                     }
@@ -1352,15 +1352,15 @@ int main()
 // -------------------------------------------------------------------------
                 if (choice == REPORT_CHOICE)
                     {
-                        cout << "This option is only accessible to campus parking staff.\n";
-                        cout << "Do you work for the campus parking department and possess a special employee parking permit?\n";
+                        cout << "\nThis option is only accessible to campus parking staff.\n";
+                        cout << "\nDo you work for the campus parking department and possess a special employee parking permit?\n";
                         cout << "Enter 1 for Yes or 0 for No: ";
                         cin >> parkingStaffpermit;
 
                         if (parkingStaffpermit == true)
                             {
-                                cout << "Access granted.\n";
-                                cout << "In order to get an 'End-of-the-Day' report around closing time, please enter today's date (MM-DD-YYYY): ";
+                                cout << "\nAccess granted.\n";
+                                cout << "\nIn order to get an 'End-of-the-Day' report around closing time, please enter today's date (MM-DD-YYYY): ";
                                 cin >> todaysDate;
                                 cout << "\nEnd of the Day Revenue Report: " << todaysDate << "\n\n";
                                 cout << "+-----------+-------------------+-----------------+\n";
@@ -1393,8 +1393,8 @@ int main()
 
                         else
                             {
-                                cout << "Access denied.\n";
-                                cout << "Only parking staff can access the information displayed in this option.\n";
+                                cout << "\nAccess denied.\n";
+                                cout << "\nOnly parking staff can access the information displayed in this option.\n";
                                 cout << "Please choose option 1 for parking information or option 4 to terminate the program.\n";
                             }
                     }
@@ -1404,14 +1404,14 @@ int main()
 // -------------------------------------------------------------------------
                 if (choice == QUIT_CHOICE)
                     {
-                        cout << "Are you sure you want to quit?\n";
+                        cout << "\nAre you sure you want to quit?\n";
                         cout << "Enter 1 for Yes or 0 for No: ";
                         cin >> quitExit;
 
                         if (quitExit == true)
-                            cout << "The program will terminate. Goodbye!\n";
+                            cout << "\nThe program will terminate. Goodbye!\n";
                         else
-                            cout << "Returning to main menu...\n";
+                            cout << "\nReturning to main menu...\n";
                     }
             } while (!quitExit);
 
